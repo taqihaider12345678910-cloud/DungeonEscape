@@ -1,4 +1,3 @@
-<img width="1893" height="979" alt="image" src="https://github.com/user-attachments/assets/9fbe0d08-3283-4ea8-9a4f-7eaf1892ac37" /># Dungeon Escape
 
 **Dungeon Escape** is a 2D maze adventure game developed in C++ where players navigate through challenging mazes, avoid dangerous TNT obstacles, collect keys, unlock doors, and ultimately discover the legendary Mythic Exit Gate.
 
